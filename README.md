@@ -1,7 +1,7 @@
 
 # Panuel Data Science Portfolio
 
-Hi, I’m **Panuel Kgabo Mabye**, an Informatics graduate passionate about **Data Science, Data Analytics, Business Intelligence, and Software Testing, and Project Management**.
+Hi, I’m **Panuel Kgabo Mabye**, an Informatics graduate passionate about **Data Science, Data Analytics, Business Intelligence**, with an interest in **Software Testing** and **Project Management**.
 
 ## About Me
 I enjoy working with data to discover insights, build dashboards, and support better business decisions.  
@@ -26,13 +26,8 @@ Average demand peaks at about 19:00 and is lowest at 04:00–05:00.
 ---
 
 ### 2. [Student Academic Performance Analysis](student-performance-analysis/)
-**Tools:** SAS, Power BI  
-Analyzed student performance using attendance, study hours, sleep hours, and CGPA.
-
-**Key Insights:**
-- Examined how study hours and attendance relate to performance
-- Built performance categories
-- Created Power BI dashboard
+**Tools:** Power BI  
+Across 5,000 student records, previous GPA had the strongest relationship with final CGPA (0.88), followed by attendance (0.30) and study hours (0.23).
 
 ---
 
@@ -48,7 +43,13 @@ Analysed revenue by year and delivery performance from orders, items and custome
 
 ---
 
-### 5. Business Analysis Project
+### 5. [CardioGoodFitness Customer Analysis](cardio-fitness-analysis/)
+**Tools:** R  
+Buyers of the TM798 treadmill have a much higher median income than buyers of the other models.
+
+---
+
+### 6. Business Analysis Project
 **Project:** TUT Integrated Registration Support System  
 Created business analysis documentation for improving student registration processes.
 
@@ -59,12 +60,6 @@ Created business analysis documentation for improving student registration proce
 - BPMN diagrams
 - Use cases
 - AS-IS and TO-BE process
-
----
-
-### 6. [CardioGoodFitness Customer Analysis](cardio-fitness-analysis/)
-**Tools:** R  
-Buyers of the TM798 treadmill have a much higher median income than buyers of the other models.
 
 ## Career Interests
 I am interested in opportunities such as:
@@ -78,5 +73,5 @@ I am interested in opportunities such as:
 ## Contact
 - Portfolio: https://portofolio-panuel.vercel.app/
 - Email: mabyekgabo15@gmail.com
-- LinkedIn: www.linkedin.com/in/panuel-mabye-7a8a852b4
+- LinkedIn: https://www.linkedin.com/in/panuel-mabye-7a8a852b4
 - GitHub: https://github.com/mabyekgabo15-ops
