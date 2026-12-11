@@ -25,7 +25,7 @@ Average demand peaks at about 19:00 and is lowest at 04:00–05:00.
 
 ---
 
-### 2. Student Academic Performance Analysis
+### 2. [Student Academic Performance Analysis](student-performance-analysis/)
 **Tools:** SAS, Power BI  
 Analyzed student performance using attendance, study hours, sleep hours, and CGPA.
 
@@ -38,7 +38,7 @@ Analyzed student performance using attendance, study hours, sleep hours, and CGP
 
 ### 3. [Food Prices Analysis](food-prices-analysis/)
 **Tools:** SAS, Power BI  
-Compared food prices across five countries, 2018–2022.
+Average USD prices rose about 21% across five countries, 2018–2022.
 
 ---
 
