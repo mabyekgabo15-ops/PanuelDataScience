@@ -1,77 +1,24 @@
+# South African Food Prices (WFP Market Data)
 
-# Panuel Data Science Portfolio
+**Tool:** R (dplyr, ggplot2, lubridate, knitr)
 
-Hi, I’m **Panuel Kgabo Mabye**, an Informatics graduate passionate about **Data Science, Data Analytics, Business Intelligence**, with an interest in **Software Testing** and **Project Management**.
+**Question:** How have maize and wheat prices changed in South Africa since 2000?
 
-## About Me
-I enjoy working with data to discover insights, build dashboards, and support better business decisions.  
-My skills include **Python, Power BI, SQL, Excel, R, SAS, data cleaning, data visualization, and business analysis**.
+**Data:** World Food Programme price data for one market, Randfontein (Gauteng): 810 wholesale records for white maize, yellow maize and wheat, in rand per kg (not included).
 
-## Technical Skills
-- Python: Pandas, NumPy, Matplotlib
-- Power BI: Dashboards, DAX, Power Query
-- SQL: Data querying and validation
-- Excel: Data analysis and reporting
-- R: Exploratory Data Analysis
-- SAS: Statistical analysis
-- QA Testing: Test cases, bug reporting, UAT support
-- Tools: GitHub, JIRA, TestRail
+**Method:** Checked for missing values, merged the price and market tables, converted dates, summarised prices by commodity, and compared annual and monthly averages.
 
-## Projects
+## Findings
+- The average price across the three commodities rose from R0.71/kg in 2000 to R5.10/kg in 2022, its highest year.
+- Wheat was consistently more expensive and more volatile than maize (median about R3.09 against R1.83–1.88).
+- White and yellow maize followed very similar trends.
+- Wheat rose sharply to about R8/kg by 2022.
+- Monthly averages differ very little, with January (R2.374) and December (R2.373) almost identical.
 
-### 1. [Uber Demand Analysis](uber-pickups-analysis/)
-**Tools:** R  
-Average demand peaks at about 19:00 and is lowest at 04:00–05:00.
+These are nominal prices and are not adjusted for inflation. The data covers one market only.
 
----
+![Price trend](images/price_trend_2000_2022.png)
+![Price distribution](images/price_distribution_by_commodity.png)
 
-### 2. [Student Academic Performance Analysis](student-performance-analysis/)
-**Tools:** Power BI  
-Across 5,000 student records, previous GPA had the strongest relationship with final CGPA (0.88), followed by attendance (0.30) and study hours (0.23).
-
----
-
-### 3. [Food Prices Analysis](food-prices-analysis/)
-**Tools:** SAS, Power BI  
-Average USD prices rose about 21% across five countries, 2018–2022.
-
----
-
-### 4. [Olist E-commerce Analytics](olist-ecommerce-analysis/)
-**Tools:** SAS  
-Analysed revenue by year and delivery performance from orders, items and customers.
-
----
-
-### 5. [CardioGoodFitness Customer Analysis](cardio-fitness-analysis/)
-**Tools:** R  
-Buyers of the TM798 treadmill have a much higher median income than buyers of the other models.
-
----
-
-### 6. Business Analysis Project
-**Project:** TUT Integrated Registration Support System  
-Created business analysis documentation for improving student registration processes.
-
-**Included:**
-- Requirements analysis
-- Stakeholder analysis
-- RACI matrix
-- BPMN diagrams
-- Use cases
-- AS-IS and TO-BE process
-
-## Career Interests
-I am interested in opportunities such as:
-- Data Analyst
-- Business Intelligence Analyst
-- Business Analyst
-- Junior Data Scientist
-- System Tester / QA Tester
-- Project Management
-
-## Contact
-- Portfolio: https://portofolio-panuel.vercel.app/
-- Email: mabyekgabo15@gmail.com
-- LinkedIn: https://www.linkedin.com/in/panuel-mabye-7a8a852b4
-- GitHub: https://github.com/mabyekgabo15-ops
+**Report:** [food_price_market_analysis.html](food_price_market_analysis.html) (download and open in a browser)  
+**Code:** [food_price_market_analysis.R](food_price_market_analysis.R)
